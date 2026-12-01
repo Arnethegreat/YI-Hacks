@@ -1,4 +1,4 @@
-# Chaos Edition Beta 0.5
+# Chaos Edition Beta 0.6
 
 A Yoshi's Island hack that randomly enables silly gameplay modes (and optionally
 randomizes graphics, music and screen exits) as you play.
